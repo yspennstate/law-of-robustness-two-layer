@@ -1,5 +1,7 @@
 ﻿# Numerical checks for "A law of robustness for two-layer neural networks with arbitrary weights"
 
+Zenodo: [doi:10.5281/zenodo.25627166](https://doi.org/10.5281/zenodo.25627166) (all versions).
+
 This repository holds the numerical scripts accompanying the paper by Yitzchak Shmalo.
 Each script reproduces one of the checks reported in the paper's numerics section; all
 use the fixed seed 20260707 and run in well under a minute. Run any of them with
