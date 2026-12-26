@@ -21,7 +21,7 @@ Requires only NumPy.
 
 ## Supplementary note
 
-`supplement.tex` / `supplement.pdf` develop the reduction of the log-free conjecture, in the
+`supplement.tex` / [`supplement.pdf`](supplement.pdf) develop the reduction of the log-free conjecture, in the
 critical band of widths, to the single multiplier estimate stated as a conjecture in Section 9
 of the paper, together with the unconditional structure around it: occupancy, value-mass,
 serving-capacity, and pile-up lemmas; an affine supremum identity; the single-direction case
